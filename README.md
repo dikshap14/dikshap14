@@ -4,7 +4,6 @@ I’m a Blockchain developer. I spend most of my time coding new things and lear
 
 Feel free to follow my GitHub profile or to contact me on [LinkedIn](https://www.linkedin.com/in/dikshap14/)
 
-- 🌳 Blockchain developer at [Wipro](https://www.wipro.com/) 
 - 💖 Passionate about learning new technologies
 - 💖 Self learned Artist [Artisian Fragrance]()
 - 🦸🏼‍♂️ Co-Founder of  [Artisian Fragrance]() 
